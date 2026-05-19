@@ -67,12 +67,12 @@ export default function Skills() {
 
         {/* Tabs */}
         <div className="flex justify-center mb-10">
-          <div className="flex gap-1 p-1 glass-card rounded-xl">
+          <div className="flex gap-1 p-1 glass-card rounded-xl w-full sm:w-auto">
             {tabs.map(({ key, label }) => (
               <button
                 key={key}
                 onClick={() => setActiveTab(key)}
-                className={`px-5 py-2.5 rounded-lg text-sm font-semibold transition-all ${
+                className={`flex-1 sm:flex-none px-3 sm:px-5 py-2 sm:py-2.5 rounded-lg text-xs sm:text-sm font-semibold transition-all ${
                   activeTab === key
                     ? 'gradient-bg text-white shadow-lg shadow-blue-500/20'
                     : 'text-slate-400 hover:text-white'
@@ -87,7 +87,7 @@ export default function Skills() {
         {/* Skill grid */}
         <motion.div
           key={activeTab}
-          className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6 gap-3"
+          className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.3 }}

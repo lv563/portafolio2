@@ -1,10 +1,10 @@
 import { motion } from 'framer-motion'
-import { FiArrowDown, FiDownload, FiMessageCircle, FiGithub, FiLinkedin } from 'react-icons/fi'
+import { FiArrowDown, FiDownload, FiMessageCircle, FiGithub } from 'react-icons/fi'
 import { BsWhatsapp } from 'react-icons/bs'
 import { useLanguage } from '../contexts/LanguageContext'
 import { useTypewriter } from '../hooks/useTypewriter'
 import {
-  GITHUB_URL, LINKEDIN_URL, WHATSAPP_URL, CV_PATH, AVATAR_PATH,
+  GITHUB_URL, WHATSAPP_URL, CV_PATH, AVATAR_PATH,
 } from '../constants/data'
 
 const fadeUp = (delay = 0) => ({
@@ -94,9 +94,8 @@ export default function Hero() {
             {/* Social links */}
             <motion.div {...fadeUp(0.7)} className="flex items-center gap-4">
               {[
-                { href: GITHUB_URL,   Icon: FiGithub,   label: 'GitHub'   },
-                { href: LINKEDIN_URL, Icon: FiLinkedin,  label: 'LinkedIn' },
-                { href: WHATSAPP_URL, Icon: BsWhatsapp,  label: 'WhatsApp' },
+                { href: GITHUB_URL,   Icon: FiGithub,  label: 'GitHub'   },
+                { href: WHATSAPP_URL, Icon: BsWhatsapp, label: 'WhatsApp' },
               ].map(({ href, Icon, label }) => (
                 <a
                   key={label}

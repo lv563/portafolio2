@@ -1,9 +1,11 @@
 import { motion } from 'framer-motion'
-import { FiExternalLink, FiGithub, FiFolder } from 'react-icons/fi'
+import { FiExternalLink, FiGithub, FiFolder, FiLock } from 'react-icons/fi'
 import { useLanguage } from '../contexts/LanguageContext'
 import SectionHeader from './ui/SectionHeader'
 
 function ProjectCard({ project, index }) {
+  const hasLinks = project.demoUrl || project.githubUrl
+
   return (
     <motion.div
       className="glass-card rounded-2xl overflow-hidden flex flex-col group"
@@ -46,27 +48,40 @@ function ProjectCard({ project, index }) {
           ))}
         </div>
 
-        {/* Action buttons */}
-        <div className="flex gap-3 pt-4 border-t border-white/5">
-          <a
-            href={project.demoUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex-1 flex items-center justify-center gap-2 text-xs font-semibold py-2 rounded-lg gradient-bg text-white hover:opacity-90 transition-opacity"
-          >
-            <FiExternalLink size={13} />
-            Demo
-          </a>
-          <a
-            href={project.githubUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex-1 flex items-center justify-center gap-2 text-xs font-semibold py-2 rounded-lg glass-card text-slate-300 hover:text-white hover:border-blue-400/30 transition-all border border-white/10"
-          >
-            <FiGithub size={13} />
-            GitHub
-          </a>
-        </div>
+        {/* Action buttons — only shown when links exist */}
+        {hasLinks ? (
+          <div className="flex gap-3 pt-4 border-t border-white/5">
+            {project.demoUrl && (
+              <a
+                href={project.demoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex-1 flex items-center justify-center gap-2 text-xs font-semibold py-2 rounded-lg gradient-bg text-white hover:opacity-90 transition-opacity"
+              >
+                <FiExternalLink size={13} />
+                Demo
+              </a>
+            )}
+            {project.githubUrl && (
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex-1 flex items-center justify-center gap-2 text-xs font-semibold py-2 rounded-lg glass-card text-slate-300 hover:text-white hover:border-blue-400/30 transition-all border border-white/10"
+              >
+                <FiGithub size={13} />
+                GitHub
+              </a>
+            )}
+          </div>
+        ) : (
+          <div className="pt-4 border-t border-white/5">
+            <p className="flex items-center gap-1.5 text-xs text-slate-600">
+              <FiLock size={11} />
+              Private client project
+            </p>
+          </div>
+        )}
       </div>
     </motion.div>
   )
@@ -88,25 +103,6 @@ export default function Projects() {
             <ProjectCard key={project.name} project={project} index={i} />
           ))}
         </div>
-
-        {/* GitHub CTA */}
-        <motion.div
-          className="mt-12 text-center"
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ delay: 0.5 }}
-        >
-          <a
-            href="https://github.com/lv563"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-secondary inline-flex"
-          >
-            <FiGithub size={16} />
-            View All on GitHub
-          </a>
-        </motion.div>
       </div>
     </section>
   )

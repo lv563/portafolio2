@@ -1,7 +1,7 @@
-import { FiGithub, FiLinkedin, FiMail } from 'react-icons/fi'
+import { FiGithub, FiMail } from 'react-icons/fi'
 import { BsWhatsapp } from 'react-icons/bs'
 import { useLanguage } from '../contexts/LanguageContext'
-import { GITHUB_URL, LINKEDIN_URL, WHATSAPP_URL, EMAIL } from '../constants/data'
+import { GITHUB_URL, WHATSAPP_URL, EMAIL } from '../constants/data'
 
 const NAV_KEYS = ['about', 'skills', 'experience', 'projects', 'services', 'contact']
 
@@ -47,10 +47,9 @@ export default function Footer() {
             <p className="text-slate-300 font-semibold text-sm mb-4">Connect</p>
             <div className="flex gap-3 mb-4">
               {[
-                { href: GITHUB_URL,   Icon: FiGithub,   label: 'GitHub'   },
-                { href: LINKEDIN_URL, Icon: FiLinkedin,  label: 'LinkedIn' },
-                { href: WHATSAPP_URL, Icon: BsWhatsapp,  label: 'WhatsApp' },
-                { href: `mailto:${EMAIL}`, Icon: FiMail, label: 'Email'   },
+                { href: GITHUB_URL,        Icon: FiGithub,  label: 'GitHub'   },
+                { href: WHATSAPP_URL,       Icon: BsWhatsapp, label: 'WhatsApp' },
+                { href: `mailto:${EMAIL}`, Icon: FiMail,    label: 'Email'    },
               ].map(({ href, Icon, label }) => (
                 <a
                   key={label}

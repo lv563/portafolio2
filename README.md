@@ -41,14 +41,14 @@ All content lives in **one file**: `src/constants/data.js`
 | Skills              | `skills` export                      |
 | Experience          | `content.en.experience.items`        |
 | Services            | `content.en.services.items`          |
-| Testimonials        | `content.en.testimonials.items`      |
 
 ## Assets
 
 - **Avatar**: `public/avatar.jpeg`
-- **CV PDF**: `public/cv.pdf`
+- **CV PDF (English)**: `public/cv-en.pdf`
+- **CV PDF (Spanish)**: `public/cv-es.pdf`
 
-To update either, just replace the file in `public/` — filename must match.
+The "Download CV" button automatically serves the PDF matching the active language toggle. To update either, just replace the file in `public/` — filename must match.
 
 ## Deploy to GitHub Pages
 
@@ -65,7 +65,8 @@ Or deploy instantly on **Vercel / Netlify** by connecting the repo.
 portfolio/
 ├── public/
 │   ├── avatar.jpeg       # Your photo
-│   ├── cv.pdf            # Your CV
+│   ├── cv-en.pdf         # CV (English)
+│   ├── cv-es.pdf         # CV (Spanish)
 │   └── favicon.svg
 ├── src/
 │   ├── components/
@@ -79,7 +80,6 @@ portfolio/
 │   │   ├── Experience.jsx
 │   │   ├── Projects.jsx
 │   │   ├── Services.jsx
-│   │   ├── Testimonials.jsx
 │   │   ├── Contact.jsx
 │   │   └── Footer.jsx
 │   ├── constants/

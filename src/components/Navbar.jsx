@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { FiMenu, FiX, FiDownload } from 'react-icons/fi'
 import { useLanguage } from '../contexts/LanguageContext'
-import { CV_PATH } from '../constants/data'
+import { CV_PATH_EN, CV_PATH_ES } from '../constants/data'
 
 const NAV_KEYS = ['about', 'skills', 'experience', 'projects', 'services', 'contact']
 
@@ -10,6 +10,8 @@ export default function Navbar() {
   const { t, lang, toggleLanguage } = useLanguage()
   const [scrolled, setScrolled] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
+  const cvPath = lang === 'es' ? CV_PATH_ES : CV_PATH_EN
+  const cvFilename = `Luis_Vargas_Vizcaino_CV_${lang.toUpperCase()}.pdf`
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20)
@@ -70,8 +72,8 @@ export default function Navbar() {
 
             {/* CV Download */}
             <a
-              href={CV_PATH}
-              download="Luis_Vargas_CV.pdf"
+              href={cvPath}
+              download={cvFilename}
               className="flex items-center gap-2 text-sm font-medium px-4 py-2 rounded-lg gradient-bg text-white hover:opacity-90 hover:shadow-lg hover:shadow-blue-500/25 transition-all"
             >
               <FiDownload size={14} />
@@ -119,8 +121,8 @@ export default function Navbar() {
                   <span className={lang === 'es' ? 'text-blue-400' : 'text-slate-500'}>ES</span>
                 </button>
                 <a
-                  href={CV_PATH}
-                  download="Luis_Vargas_CV.pdf"
+                  href={cvPath}
+                  download={cvFilename}
                   className="flex items-center gap-2 text-sm font-medium px-4 py-2 rounded-lg gradient-bg text-white"
                 >
                   <FiDownload size={14} />

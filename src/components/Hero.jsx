@@ -3,7 +3,7 @@ import { FiArrowDown, FiDownload, FiMessageCircle, FiGithub } from 'react-icons/
 import { BsWhatsapp } from 'react-icons/bs'
 import { useLanguage } from '../contexts/LanguageContext'
 import { useTypewriter } from '../hooks/useTypewriter'
-import { GITHUB_URL, WHATSAPP_URL, CV_PATH } from '../constants/data'
+import { GITHUB_URL, WHATSAPP_URL, CV_PATH_EN, CV_PATH_ES } from '../constants/data'
 
 const fadeUp = (delay = 0) => ({
   initial: { opacity: 0, y: 30 },
@@ -12,8 +12,9 @@ const fadeUp = (delay = 0) => ({
 })
 
 export default function Hero() {
-  const { t } = useLanguage()
+  const { t, lang } = useLanguage()
   const role = useTypewriter(t.hero.roles)
+  const cvPath = lang === 'es' ? CV_PATH_ES : CV_PATH_EN
 
   const scrollToSection = (id) =>
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
@@ -73,7 +74,7 @@ export default function Hero() {
             {t.hero.cta.projects}
             <FiArrowDown size={15} />
           </button>
-          <a href={CV_PATH} download="Luis_Vargas_CV.pdf" className="btn-secondary">
+          <a href={cvPath} download={`Luis_Vargas_Vizcaino_CV_${lang.toUpperCase()}.pdf`} className="btn-secondary">
             <FiDownload size={15} />
             {t.hero.cta.cv}
           </a>

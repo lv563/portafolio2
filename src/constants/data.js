@@ -4,9 +4,10 @@
 export const GITHUB_URL = 'https://github.com/lv563'
 export const LINKEDIN_URL = '#'           // add your LinkedIn URL here
 export const WHATSAPP_URL = 'https://wa.me/18299036540'
-export const EMAIL = 'luismicrosoft563@gmail.com'
+export const EMAIL = 'luisantoniovargasvizcaino@gmail.com'
 export const PHONE = '+1 (829) 903-6540'
-export const CV_PATH = '/cv.pdf'
+export const CV_PATH_EN = '/cv-en.pdf'
+export const CV_PATH_ES = '/cv-es.pdf'
 export const AVATAR_PATH = '/avatar.jpeg'
 
 // ─────────────────────────────────────────────
@@ -78,7 +79,7 @@ export const content = {
       ],
       highlights: [
         { label: '1+',  description: 'Years of Experience' },
-        { label: '3+',  description: 'Projects Completed' },
+        { label: '5+',  description: 'Projects Completed' },
         { label: 'B2',  description: 'English Level' },
         { label: '8+',  description: 'Technologies' },
       ],
@@ -99,7 +100,7 @@ export const content = {
         {
           company:      'DevArts',
           role:         'Full Stack Developer',
-          period:       '2023 – Present',
+          period:       'Jul 2025 – Present',
           description:  'Building full-stack web applications for clients across multiple industries. Collaborated on SimplyFund, Gae, and Toma using React, Angular, Vue, .NET and PostgreSQL.',
           technologies: ['React', 'Angular', 'Vue', '.NET', 'PostgreSQL'],
         },
@@ -113,16 +114,16 @@ export const content = {
         {
           company:      'Alterna Academy',
           role:         'Full Stack Bootcamp Graduate',
-          period:       '2022 – 2023',
+          period:       '2024 – 2025',
           description:  'Completed an intensive 1-year Full Stack bootcamp covering React, Node.js, databases, REST APIs, and professional development practices.',
           technologies: ['JavaScript', 'React', 'Node.js', 'HTML/CSS', 'SQL'],
         },
         {
-          company:      'Call Center & Sales',
-          role:         'Customer Service Representative',
-          period:       '2020 – 2022',
-          description:  'Handled international client communications in English, technical troubleshooting, and sales. Built strong communication and problem-solving skills in high-pressure environments.',
-          technologies: ['English B2', 'Technical Support', 'Sales', 'CRM'],
+          company:      'Alorica / Teleperformance / Concentrix',
+          role:         'Customer Service Representative (English)',
+          period:       '2023 – 2025',
+          description:  'Handled international client communications in English, resolving inquiries and technical issues under quality and response-time metrics. Built the communication and problem-solving skills now applied in remote, English-speaking work environments.',
+          technologies: ['English B2', 'Customer Support', 'CRM'],
         },
       ],
     },
@@ -157,6 +158,24 @@ export const content = {
           demoUrl:      null,
           githubUrl:    null,
         },
+        {
+          name:         'Church Management System',
+          tagline:      'Freelance · Nonprofit administration',
+          description:  'Hybrid app (Ionic + Angular) with reporting dashboards (Chart.js) for a nonprofit organization, backed by a .NET API with continuous integration.',
+          technologies: ['Ionic', 'Angular', 'Chart.js', '.NET', 'CI/CD'],
+          category:     'Freelance · Hybrid App',
+          demoUrl:      null,
+          githubUrl:    null,
+        },
+        {
+          name:         'Productivity Platform',
+          tagline:      'Freelance · Gamified personal productivity',
+          description:  'Next.js + Supabase frontend with drag-and-drop boards and server-state management (TanStack Query). Evaluated two backend architectures — NestJS + Prisma + queues + AWS S3, and .NET Aspire microservices — to find the best fit for the client.',
+          technologies: ['Next.js', 'Supabase', 'NestJS', 'Prisma', '.NET Aspire'],
+          category:     'Freelance · Full Stack',
+          demoUrl:      null,
+          githubUrl:    null,
+        },
       ],
     },
     services: {
@@ -186,40 +205,6 @@ export const content = {
           title:       'n8n Automation',
           description: 'Automate repetitive business workflows with n8n — saving hours every week and reducing human error across your operations.',
           features:    ['Workflow Automation', 'API Integrations', 'Data Pipelines', 'Webhooks'],
-        },
-      ],
-    },
-    testimonials: {
-      title:    'Testimonials',
-      subtitle: 'What clients say about working with me',
-      items: [
-        {
-          name:   'Carlos Méndez',
-          role:   'CEO, StartupDom',
-          text:   "Luis delivered our landing page in record time with exceptional quality. His attention to detail and communication throughout the project were outstanding. Highly recommend!",
-          avatar: 'CM',
-          stars:  5,
-        },
-        {
-          name:   'Sarah Johnson',
-          role:   'Product Manager, TechFlow',
-          text:   "Working with Luis was a fantastic experience. He understood our requirements perfectly and delivered a clean, modern web app that exceeded our expectations.",
-          avatar: 'SJ',
-          stars:  5,
-        },
-        {
-          name:   'Miguel Torres',
-          role:   'Founder, DigitalRD',
-          text:   "Luis built our entire platform from scratch. His full-stack skills and problem-solving are impressive. Delivered on time and within budget — exactly what we needed.",
-          avatar: 'MT',
-          stars:  5,
-        },
-        {
-          name:   'Amanda Clark',
-          role:   'Marketing Director, GrowthCo',
-          text:   "The n8n automation workflows Luis set up save us hours every week. Professional, reliable, and always responsive. I'll definitely work with him again.",
-          avatar: 'AC',
-          stars:  5,
         },
       ],
     },
@@ -280,7 +265,7 @@ export const content = {
       ],
       highlights: [
         { label: '1+',  description: 'Años de Experiencia' },
-        { label: '3+',  description: 'Proyectos Completados' },
+        { label: '5+',  description: 'Proyectos Completados' },
         { label: 'B2',  description: 'Nivel de Inglés' },
         { label: '8+',  description: 'Tecnologías' },
       ],
@@ -301,7 +286,7 @@ export const content = {
         {
           company:      'DevArts',
           role:         'Full Stack Developer',
-          period:       '2023 – Presente',
+          period:       'Jul 2025 – Presente',
           description:  'Construcción de aplicaciones web full-stack para clientes de diversas industrias. Colaboré en SimplyFund, Gae y Toma usando React, Angular, Vue, .NET y PostgreSQL.',
           technologies: ['React', 'Angular', 'Vue', '.NET', 'PostgreSQL'],
         },
@@ -315,16 +300,16 @@ export const content = {
         {
           company:      'Alterna Academy',
           role:         'Egresado Bootcamp Full Stack',
-          period:       '2022 – 2023',
+          period:       '2024 – 2025',
           description:  'Completé un intensivo bootcamp Full Stack de 1 año que abarcó React, Node.js, bases de datos, APIs REST y prácticas de desarrollo profesional.',
           technologies: ['JavaScript', 'React', 'Node.js', 'HTML/CSS', 'SQL'],
         },
         {
-          company:      'Call Center y Ventas',
-          role:         'Representante de Atención al Cliente',
-          period:       '2020 – 2022',
-          description:  'Atendí comunicaciones internacionales en inglés, soporte técnico y ventas. Desarrollé sólidas habilidades de comunicación y resolución de problemas en entornos de alta presión.',
-          technologies: ['Inglés B2', 'Soporte Técnico', 'Ventas', 'CRM'],
+          company:      'Alorica / Teleperformance / Concentrix',
+          role:         'Representante de Servicio al Cliente (Inglés)',
+          period:       '2023 – 2025',
+          description:  'Atención al cliente en inglés para procesos internacionales, resolviendo consultas e incidencias bajo métricas de calidad y tiempo de respuesta. Base de las habilidades de comunicación y resolución de problemas que hoy aplico en entornos de trabajo remoto en inglés.',
+          technologies: ['Inglés B2', 'Atención al Cliente', 'CRM'],
         },
       ],
     },
@@ -359,6 +344,24 @@ export const content = {
           demoUrl:      null,
           githubUrl:    null,
         },
+        {
+          name:         'Sistema de Gestión Eclesiástica',
+          tagline:      'Freelance · Administración sin fines de lucro',
+          description:  'App híbrida (Ionic + Angular) con dashboards de reportes (Chart.js) para una organización sin fines de lucro, respaldada por una API en .NET con integración continua.',
+          technologies: ['Ionic', 'Angular', 'Chart.js', '.NET', 'CI/CD'],
+          category:     'Freelance · App Híbrida',
+          demoUrl:      null,
+          githubUrl:    null,
+        },
+        {
+          name:         'Plataforma de Productividad',
+          tagline:      'Freelance · Productividad personal gamificada',
+          description:  'Frontend en Next.js + Supabase con tableros drag-and-drop y estado de servidor (TanStack Query). Evalué dos arquitecturas backend — NestJS + Prisma + colas + AWS S3, y microservicios con .NET Aspire — para decidir la más adecuada para el cliente.',
+          technologies: ['Next.js', 'Supabase', 'NestJS', 'Prisma', '.NET Aspire'],
+          category:     'Freelance · Full Stack',
+          demoUrl:      null,
+          githubUrl:    null,
+        },
       ],
     },
     services: {
@@ -388,40 +391,6 @@ export const content = {
           title:       'Automatización n8n',
           description: 'Automatiza flujos de trabajo repetitivos con n8n — ahorrando horas cada semana y reduciendo errores humanos en todas tus operaciones.',
           features:    ['Automatización de Flujos', 'Integraciones API', 'Pipelines de Datos', 'Webhooks'],
-        },
-      ],
-    },
-    testimonials: {
-      title:    'Testimonios',
-      subtitle: 'Lo que dicen los clientes sobre trabajar conmigo',
-      items: [
-        {
-          name:   'Carlos Méndez',
-          role:   'CEO, StartupDom',
-          text:   '¡Luis entregó nuestra landing page en tiempo récord con una calidad excepcional! Su atención al detalle y comunicación durante todo el proyecto fueron sobresalientes. ¡Altamente recomendado!',
-          avatar: 'CM',
-          stars:  5,
-        },
-        {
-          name:   'Sarah Johnson',
-          role:   'Product Manager, TechFlow',
-          text:   'Trabajar con Luis fue una experiencia fantástica. Entendió nuestros requisitos perfectamente y entregó una aplicación web limpia y moderna que superó nuestras expectativas.',
-          avatar: 'SJ',
-          stars:  5,
-        },
-        {
-          name:   'Miguel Torres',
-          role:   'Fundador, DigitalRD',
-          text:   'Luis construyó toda nuestra plataforma desde cero. Sus habilidades full-stack y capacidad de resolución de problemas son impresionantes. Entregado a tiempo y dentro del presupuesto.',
-          avatar: 'MT',
-          stars:  5,
-        },
-        {
-          name:   'Amanda Clark',
-          role:   'Directora de Marketing, GrowthCo',
-          text:   'Los flujos de automatización con n8n que Luis configuró nos ahorran horas cada semana. Profesional, confiable y siempre receptivo. Definitivamente volveré a trabajar con él.',
-          avatar: 'AC',
-          stars:  5,
         },
       ],
     },
